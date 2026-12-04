@@ -1,7 +1,7 @@
 ### Tianna Zhang
 
 人工智能专业本科生（2027 届），方向是AIGC、计算机视觉、机器学习、具身智能，在钢铁洪流中做人类情感的纽带。
-世界上最伟大的不是算法和代码，而是爱。I don't create sight, I breathe meaning into pixels.
+世界上最伟大的不是算法和代码，而是爱。
 
 Undergraduate majoring in Artificial Intelligence (Class of 2027), focusing on AIGC, computer vision, machine learning and embodied intelligence. I aim to serve as a bond for human emotions amid the surging tide of technology.
 The greatest thing in the world is not algorithms and code, but love.
